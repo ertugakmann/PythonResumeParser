@@ -1,0 +1,12 @@
+{
+    "name": "John Doe",
+    "email": "john.doe@email.com",
+    "phone": "+44 7123 456 789\n",
+    "skills": [
+        "Python",
+        "JavaScript",
+        "React",
+        "Docker",
+        "SQL"
+    ]
+}
